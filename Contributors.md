@@ -1,5 +1,5 @@
 
-Name : E-mail
+# Name : E-mail
 
 * Chaithra Kharvi : ckha626@aucklanduni.ac.nz
 * Meghana  Moturu: mmot335@aucklanduni.ac.nz
@@ -8,20 +8,22 @@ Name : E-mail
 
 
 
-List of Contributions
+# List of Contributions
 
-Chaithra:
-
-
-
-Meghana:
+## Chaithra:
+Literature survey on emotional/mental effects
 
 
 
-Sunho:
+
+## Meghana:
 
 
-Ryan:
+
+## Sunho:
+
+
+## Ryan:
 
 
 
