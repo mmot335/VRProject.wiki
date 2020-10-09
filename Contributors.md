@@ -11,13 +11,13 @@
 # List of Contributions
 
 ## Chaithra:
-Literature survey on emotional/mental effects
+Literature review on emotional/mental effects
 
 
 
 
 ## Meghana:
-
+Literature Review on Storytelling in Virtual Reality
 
 
 ## Sunho:
