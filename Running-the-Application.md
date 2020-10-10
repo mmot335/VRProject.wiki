@@ -1,1 +1,1 @@
-Please refer to ReadMe.MD file
+Please refer to README.md file that we have provided within our Google Drive link.
