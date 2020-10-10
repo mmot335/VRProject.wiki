@@ -1,5 +1,5 @@
 
-# Name : E-mail
+##  Name : E-mail
 
 * Chaithra Kharvi : ckha626@aucklanduni.ac.nz
 * Meghana  Moturu: mmot335@aucklanduni.ac.nz
@@ -8,22 +8,22 @@
 
 
 
-# List of Contributions
+## List of Contributions
 
-## Chaithra:
+### Chaithra:
 Literature review on emotional/mental effects
 
 
 
 
-## Meghana:
+###  Meghana:
 Literature Review on Storytelling in Virtual Reality
 
 
-## Sunho:
+### Sunho:
 
 
-## Ryan:
+### Ryan:
 
 
 
